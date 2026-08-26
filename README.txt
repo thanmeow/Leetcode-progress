@@ -6,7 +6,7 @@ Technical Specifications
 
 Frontend: HTML5, CSS3 (Modern SaaS UI), JavaScript (ES6+), Chart.js
 
-Backend: Node.js, Express.js, Axios
+Backend: Node.js, Express.js, Axios.
 
 API: GraphQL (LeetCode API)
 
